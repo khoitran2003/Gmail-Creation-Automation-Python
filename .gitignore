@@ -1,0 +1,14 @@
+# Runtime data & profiles
+profiles/
+output/
+
+# Python environments & caches
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+
+# OS files
+.DS_Store
